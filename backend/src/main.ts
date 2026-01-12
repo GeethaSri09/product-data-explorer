@@ -4,11 +4,16 @@ import { AppModule } from './app.module';
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
-  // ✅ CORS ENABLE
+  // ✅ CORS (allow frontend + deploy)
   app.enableCors({
-    origin: 'http://localhost:3001',
+    origin: true, // allow all origins (safe for assignment)
+    credentials: true,
   });
 
-  await app.listen(3000);
+  // ✅ IMPORTANT: use Render provided PORT
+  const port = process.env.PORT || 3000;
+
+  await app.listen(port);
+  console.log(`🚀 Backend running on port ${port}`);
 }
 bootstrap();
