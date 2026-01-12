@@ -1,0 +1,9 @@
+{
+	"id": "1xhSFWurgoCqLRR",
+	"json": "{\"id\":\"1xhSFWurgoCqLRR\",\"url\":\"https://www.worldofbooks.com/collections/fiction-books?page=1\",\"loadedUrl\":\"https://www.worldofbooks.com/en-gb/collections/fiction-books?page=1\",\"uniqueKey\":\"https://www.worldofbooks.com/collections/fiction-books?page=1\",\"method\":\"GET\",\"noRetry\":false,\"retryCount\":0,\"errorMessages\":[],\"headers\":{},\"userData\":{\"__crawlee\":{\"state\":4}},\"handledAt\":\"2026-01-12T08:11:44.191Z\"}",
+	"method": "GET",
+	"orderNo": null,
+	"retryCount": 0,
+	"uniqueKey": "https://www.worldofbooks.com/collections/fiction-books?page=1",
+	"url": "https://www.worldofbooks.com/collections/fiction-books?page=1"
+}
